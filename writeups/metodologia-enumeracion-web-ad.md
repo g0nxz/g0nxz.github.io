@@ -64,4 +64,4 @@ Por eso mantengo una estructura fija en Obsidian durante cada auditoría de labo
 
 ## Cierre
 
-Publicar notas metodológicas y writeups de máquinas retiradas obliga a ordenar las ideas con claridad técnica. En futuras entradas de esta sección iré incorporando desgloses de laboratorios retirados, tooling propio en Go/Rust y guías de endurecimiento Linux.
+Publicar notas metodológicas y writeups de máquinas retiradas obliga a ordenar las ideas con claridad técnica. En futuras entradas de esta sección iré incorporando desgloses de laboratorios retirados, notas de metodología ofensiva y guías de endurecimiento Linux.

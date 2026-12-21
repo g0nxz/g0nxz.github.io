@@ -5,8 +5,8 @@ window.PORTFOLIO = {
   role: "Offensive Security & Systems",
   location: "Barcelona, España",
   status: "CPTS Certificado · Preparando OSCP (PEN-200)",
-  headline: "Ciberseguridad ofensiva, sistemas Linux y tooling propio.",
-  bio: "Estudiante del Grado en Ciberseguridad (UNIR) y certificado HTB CPTS & eJPT. Me enfoco en pentesting web y Active Directory, desarrollo de utilidades de red/entorno en Go y Rust, y administración endurecida de servidores Linux.",
+  headline: "Ciberseguridad ofensiva, sistemas Linux y homelab endurecido.",
+  bio: "Estudiante del Grado en Ciberseguridad (UNIR) y certificado HTB CPTS & eJPT. Me enfoco en pentesting web y Active Directory, administración endurecida de servidores Linux y entornos reproducibles en Arch y Kali.",
   links: {
     github: "https://github.com/g0nxz",
     linkedin: "https://www.linkedin.com/in/xavi-siles/", // <-- ajusta a tu slug real de LinkedIn
@@ -17,12 +17,13 @@ window.PORTFOLIO = {
     { value: "CPTS", label: "HTB Certified" },
     { value: "eJPT", label: "INE Security" },
     { value: "OSCP", label: "PEN-200 en curso" },
-    { value: "Go / Rust", label: "Tooling & Linux" }
+    { value: "Linux", label: "Homelab & Dotfiles" }
   ],
   stack: [
     "Pentesting Web (OWASP / Burp)", "Active Directory & Pivoting",
-    "Linux (Arch / Kali / Fedora)", "Go & Rust", "Java & Python",
-    "Docker & Hardening", "Caddy / Reverse Proxy", "DNSSEC & Tailscale"
+    "Linux (Arch / Kali / Fedora)", "Python, Java & Bash",
+    "Hyprland / Wayland", "Docker & Hardening",
+    "Caddy / Reverse Proxy", "DNSSEC & Tailscale"
   ],
   certifications: [
     {
@@ -72,26 +73,6 @@ window.PORTFOLIO = {
     }
   ],
   projects: [
-    {
-      id: "pivox",
-      name: "pivox",
-      lang: "Rust",
-      tone: "am",
-      visibility: "Tooling ofensivo",
-      desc: "Proxy SOCKS5, port-forwarder y túnel de pivoting TLS multiplexado escrito en Rust para moverse entre segmentos de red en laboratorios de pentesting sin dependencias externas.",
-      tags: ["Rust", "SOCKS5", "TLS", "Multiplexing", "Networking"],
-      repo: ""
-    },
-    {
-      id: "hyprdeck",
-      name: "hyprdeck",
-      lang: "Go",
-      tone: "cy",
-      visibility: "Infraestructura Linux",
-      desc: "Gestor declarativo de perfiles de entorno para Hyprland en Go con cliente IPC Unix nativo, control de stacks Docker Compose, integración con Waybar JSON y pruebas con detector de carreras (-race).",
-      tags: ["Go", "Hyprland IPC", "Docker", "Wayland", "CLI"],
-      repo: ""
-    },
     {
       id: "homelab",
       name: "Homelab 24/7 Endurecido",

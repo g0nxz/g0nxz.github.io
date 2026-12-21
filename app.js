@@ -279,7 +279,7 @@ function renderHome() {
             <span class="t-k">certs</span><span class="t-v"><b>HTB CPTS</b>, eJPT · OSCP in progress</span>
             <span class="t-k">degree</span><span class="t-v">Grado en Ciberseguridad (UNIR)</span>
             <span class="t-k">systems</span><span class="t-v">Arch / Kali / Fedora · Hyprland</span>
-            <span class="t-k">code</span><span class="t-v">Go, Rust, Python, Java, Bash</span>
+            <span class="t-k">code</span><span class="t-v">Python, Java, Bash, Lua</span>
             <span class="t-k">location</span><span class="t-v">${esc(P.location)}</span>
           </div>
           <div class="t-cmd" style="margin-top:4px"><span class="ps">❯</span>ls -1 ./stack/</div>
@@ -290,7 +290,7 @@ function renderHome() {
 
     <section class="sec">
       <div class="sec-head">
-        <div><h2>Proyectos destacados</h2><p>Herramientas propias en Go/Rust e infraestructura Linux endurecida.</p></div>
+        <div><h2>Proyectos destacados</h2><p>Infraestructura Linux endurecida y configuración reproducible de escritorio.</p></div>
         <a class="btn sm" href="#proyectos">Ver todos ${icon("arrowR")}</a>
       </div>
       <div class="grid-2">${P.projects.map(projectCard).join("")}</div>
@@ -319,9 +319,9 @@ function renderProjects() {
   return `
     <div class="sec-head">
       <div>
-        <span class="eyebrow"><span class="live-dot"></span>Ingeniería &amp; Tooling</span>
+        <span class="eyebrow"><span class="live-dot"></span>Sistemas &amp; Entorno</span>
         <h2>Proyectos técnicos</h2>
-        <p>Desarrollo propio orientado a redes, productividad en Linux y homelab endurecido.</p>
+        <p>Infraestructura Linux endurecida y configuración reproducible de escritorio.</p>
       </div>
     </div>
     <div class="grid-2">${PORTFOLIO.projects.map(projectCard).join("")}</div>
