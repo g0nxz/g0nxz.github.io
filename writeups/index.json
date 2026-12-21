@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "slug": "homelab-endurecido-24-7",
+      "file": "homelab-endurecido-24-7.md",
+      "title": "Arquitectura y hardening de un homelab Linux 24/7",
+      "category": "Infraestructura",
+      "difficulty": "Arquitectura",
+      "date": "2026-12-20",
+      "readTime": "7 min",
+      "summary": "Diseño defensivo de un servidor doméstico bare-metal: cero puertos expuestos, Caddy HTTPS con CA interna, AdGuard DNSSEC, docker-socket-proxy de solo lectura y backups 3-2-1 cifrados con Restic.",
+      "tags": ["Linux", "Hardening", "Docker", "Caddy", "DNSSEC", "Restic"]
+    },
+    {
+      "slug": "metodologia-enumeracion-web-ad",
+      "file": "metodologia-enumeracion-web-ad.md",
+      "title": "Metodología estructurada de enumeración Web y Active Directory",
+      "category": "Metodología",
+      "difficulty": "Metodología",
+      "date": "2026-12-18",
+      "readTime": "6 min",
+      "summary": "Flujo de trabajo repetible aplicado en preparación CPTS y OSCP: mapeo de superficie, análisis manual de aplicaciones web/APIs, lectura de relaciones en Active Directory y documentación orientada a informe.",
+      "tags": ["Pentesting", "Web", "Active Directory", "CPTS", "OSCP", "Reporting"]
+    }
+  ]
+}

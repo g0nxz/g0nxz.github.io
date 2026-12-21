@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06080b">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Xavi Siles (g0nxz) — Ciberseguridad Ofensiva (HTB CPTS, eJPT, OSCP en curso), Sistemas Linux, Go/Rust y Writeups técnicos.">
+<title>g0nxz · Xavi Siles — Offensive Security & Systems</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2306080b'/%3E%3Cpath d='M16 4l10.4 6v12L16 28 5.6 22V10z' fill='none' stroke='%2334d399' stroke-width='1.9'/%3E%3Cpath d='M11.5 13l3.5 3-3.5 3M16.5 19h4' fill='none' stroke='%2322d3ee' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=1">
+<script src="data.js?v=1" defer></script>
+<script src="app.js?v=1" defer></script>
+</head>
+<body>
+<div class="ambience" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#inicio" aria-label="g0nxz inicio">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32">
+          <path d="M16 3.5l10.8 6.25v12.5L16 28.5 5.2 22.25V9.75z"/>
+          <path class="ac" d="M11 12.5l3.8 3.5-3.8 3.5M16.8 19.5h4.2"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>g0nxz</strong>
+        <small>Xavi Siles · Sec &amp; Systems</small>
+      </span>
+    </a>
+
+    <nav class="tabs" role="tablist" aria-label="Navegación principal">
+      <a class="tab" role="tab" href="#inicio" data-view="home" aria-selected="true"><span data-icon="terminal"></span><span>Perfil</span></a>
+      <a class="tab" role="tab" href="#proyectos" data-view="projects" aria-selected="false"><span data-icon="code"></span><span>Proyectos</span></a>
+      <a class="tab" role="tab" href="#writeups" data-view="writeups" aria-selected="false"><span data-icon="book"></span><span>Writeups</span></a>
+      <a class="tab" role="tab" href="#certificaciones" data-view="certs" aria-selected="false"><span data-icon="shield"></span><span>Certs</span></a>
+    </nav>
+
+    <div class="top-right">
+      <button class="cmd-btn" id="openCmd" type="button" title="Buscar en el portfolio (⌘K o /)">
+        <span data-icon="search"></span>
+        <span class="cmd-lbl">Buscar…</span>
+        <kbd>⌘K</kbd>
+      </button>
+      <a class="icon-link" id="topGh" href="https://github.com/g0nxz" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><span data-icon="github"></span></a>
+      <a class="icon-link" id="topLi" href="#contacto" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><span data-icon="linkedin"></span></a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="app" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <span>g0nxz · Xavi Siles — Portfolio &amp; Writeups</span>
+    <span class="foot-meta">100 % estático · sin trackers · <kbd>⌘K</kbd> búsqueda rápida</span>
+  </div>
+</footer>
+
+<!-- Paleta de comandos ⌘K -->
+<div class="modal-wrap" id="cmdWrap" hidden>
+  <div class="modal-scrim" data-close-cmd></div>
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Búsqueda rápida">
+    <div class="modal-head">
+      <span data-icon="search"></span>
+      <input id="cmdInput" type="search" placeholder="Buscar writeups, proyectos, certificaciones o secciones…" autocomplete="off" spellcheck="false">
+      <kbd>ESC</kbd>
+    </div>
+    <div class="modal-list" id="cmdList"></div>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+</body>
+</html>
