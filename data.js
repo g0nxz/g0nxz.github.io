@@ -9,9 +9,9 @@ window.PORTFOLIO = {
   bio: "Estudiante del Grado en Ciberseguridad (UNIR) y certificado HTB CPTS & eJPT. Me enfoco en pentesting web y Active Directory, administración endurecida de servidores Linux y entornos reproducibles en Arch y Kali.",
   links: {
     github: "https://github.com/g0nxz",
-    linkedin: "https://www.linkedin.com/in/xavi-siles/", // <-- ajusta a tu slug real de LinkedIn
-    htb: "https://app.hackthebox.com/",                  // <-- opcional: tu perfil público de HTB
-    email: ""                                            // <-- opcional: correo de contacto profesional
+    linkedin: "https://www.linkedin.com/in/xavier-siles-pulido/",
+    htb: "https://profile.hackthebox.com/profile/019df51a-2e80-73a6-903a-c99e72e796d6",
+    email: ""
   },
   stats: [
     { value: "CPTS", label: "HTB Certified" },
