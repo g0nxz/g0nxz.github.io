@@ -21,9 +21,9 @@ window.PORTFOLIO = {
   ],
   stack: [
     "Pentesting Web (OWASP / Burp)", "Active Directory & Pivoting",
-    "Linux (Arch / Kali / Fedora)", "Python, Java & Bash",
-    "Hyprland / Wayland", "Docker & Hardening",
-    "Caddy / Reverse Proxy", "DNSSEC & Tailscale"
+    "Linux (Kali / Fedora / Arch)", "Proxmox VE & OPNsense",
+    "Docker, Exegol & Hardening", "Caddy HTTPS & DNSSEC",
+    "Tailscale Split DNS", "Python, Java & Bash"
   ],
   certifications: [
     {
@@ -75,13 +75,13 @@ window.PORTFOLIO = {
   projects: [
     {
       id: "homelab",
-      name: "Homelab 24/7 Endurecido",
-      lang: "Linux · Docker",
+      name: "Homelab & Lab Ofensivo en 3 Nodos",
+      lang: "Linux · Proxmox · Docker",
       tone: "em",
       visibility: "Arquitectura",
-      desc: "Servidor bare-metal con Fedora Server, reverse proxy Caddy HTTPS con CA interna, AdGuard Home DoH/DoT + DNSSEC, docker-socket-proxy de solo lectura, fail2ban, backups cifrados 3-2-1 y apps web propias sin frameworks.",
-      tags: ["Fedora", "Caddy", "DNSSEC", "Hardening", "Restic", "n8n"],
-      writeup: "homelab-endurecido-24-7"
+      desc: "Infraestructura de 3 nodos: servidor 24/7 endurecido (Fedora, Caddy HTTPS con CA interna, AdGuard DNSSEC, Split DNS, backups 3-2-1 Restic), hipervisor Proxmox VE 9 (OPNsense, labs Web/API y Wazuh SIEM) y estación Kali GPU con Exegol y NFS.",
+      tags: ["Proxmox", "Fedora", "OPNsense", "Caddy", "DNSSEC", "Wazuh", "Restic"],
+      writeup: "laboratorio-ofensivo-3-nodos-proxmox"
     },
     {
       id: "dotfiles",

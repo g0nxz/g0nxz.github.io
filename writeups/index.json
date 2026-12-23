@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "slug": "laboratorio-ofensivo-3-nodos-proxmox",
+      "file": "laboratorio-ofensivo-3-nodos-proxmox.md",
+      "title": "Laboratorio ofensivo y defensivo en 3 nodos: Proxmox VE, OPNsense y Kali GPU",
+      "category": "Infraestructura",
+      "difficulty": "Arquitectura",
+      "date": "2026-12-23",
+      "readTime": "8 min",
+      "summary": "Diseño de un homelab de ciberseguridad en 3 nodos físicos: servidor 24/7 endurecido, hipervisor Proxmox VE 9 con redes aisladas (OPNsense, labs Web/API y Wazuh SIEM) y estación Kali GPU con Exegol, WoL y almacenamiento NFS compartido.",
+      "tags": ["Proxmox", "OPNsense", "Kali", "Pivoting", "Wazuh", "NFS", "Hardening"]
+    },
+    {
       "slug": "homelab-endurecido-24-7",
       "file": "homelab-endurecido-24-7.md",
       "title": "Arquitectura y hardening de un homelab Linux 24/7",
