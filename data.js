@@ -21,9 +21,9 @@ window.PORTFOLIO = {
   ],
   stack: [
     "Pentesting Web (OWASP / Burp)", "Active Directory & Pivoting",
-    "Linux (Kali / Fedora / Arch)", "Proxmox VE & OPNsense",
-    "Docker, Exegol & Hardening", "Caddy HTTPS & DNSSEC",
-    "Tailscale Split DNS", "Python, Java & Bash"
+    "Wazuh SIEM & Purple Team", "Linux (Kali / Fedora / Arch)",
+    "Proxmox VE & OPNsense", "Docker, Exegol & Hardening",
+    "Caddy HTTPS & DNSSEC", "Tailscale Split DNS", "Python, Java & Bash"
   ],
   certifications: [
     {
@@ -79,7 +79,7 @@ window.PORTFOLIO = {
       lang: "Linux · Proxmox · Docker",
       tone: "em",
       visibility: "Arquitectura",
-      desc: "Infraestructura de 3 nodos: servidor 24/7 endurecido (Fedora, Caddy HTTPS con CA interna, AdGuard DNSSEC, Split DNS, backups 3-2-1 Restic), hipervisor Proxmox VE 9 (OPNsense, labs Web/API y Wazuh SIEM) y estación Kali GPU con Exegol y NFS.",
+      desc: "Infraestructura de 3 nodos: servidor 24/7 endurecido (Fedora, Caddy HTTPS con CA interna, AdGuard DNSSEC, Split DNS, Beszel, backups 3-2-1 Restic), hipervisor Proxmox VE 9 (OPNsense, labs Web/API y Wazuh SIEM con telemetría MITRE ATT&CK) y estación Kali GPU con Exegol y NFS.",
       tags: ["Proxmox", "Fedora", "OPNsense", "Caddy", "DNSSEC", "Wazuh", "Restic"],
       writeup: "laboratorio-ofensivo-3-nodos-proxmox"
     },
